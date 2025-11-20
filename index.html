@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Travel With Strangers</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Marck+Script&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap"
+    rel="stylesheet">
+
+  <!-- Style.css -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-----------------------------------------------------------------------------
+  ------------------------------------NavBar-------------------------------------
+  ------------------------------------------------------------------------------>
+  <nav>
+    <div class="logo"><i class="fas fa-plane-departure"></i> Travel With Strangers</div>
+    <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
+      <li><a href="#destinations" class="nav-link"><i class="fas fa-map-marked-alt"></i> Destinations</a></li>
+
+      <li class="mega-dropdown">
+        <a href="#packages" class="nav-link"><i class="fas fa-suitcase-rolling"></i> Packages</a>
+        <div class="mega-menu">
+          <div class="mega-column">
+            <div class="accordion-section">
+              <h4>North India</h4>
+              <ul>
+                <li><a href="#">Delhi</a></li>
+                <li><a href="#">Agra</a></li>
+                <li><a href="#">Manali</a></li>
+                <li><a href="#">Shimla</a></li>
+                <li><a href="#">Jaipur</a></li>
+              </ul>
+            </div>
+            <div class="accordion-section">
+              <h4>North East</h4>
+              <ul>
+                <li><a href="#">Gangtok</a></li>
+                <li><a href="#">Pelling</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-column">
+            <div class="accordion-section">
+              <h4>East India</h4>
+              <ul>
+                <li><a href="#">West Bengal</a></li>
+                <li><a href="#">Darjeeling</a></li>
+                <li><a href="#">Arunachal Pradesh</a></li>
+              </ul>
+            </div>
+            <div class="accordion-section">
+              <h4>Educational</h4>
+              <ul>
+                <li><a href="#">Goa</a></li>
+                <li><a href="#">Bangalore</a></li>
+                <li><a href="#">Mysore</a></li>
+                <li><a href="#">Kochi</a></li>
+                <li><a href="#">Manali</a></li>
+                <li><a href="#">Darjeeling</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-column">
+            <div class="accordion-section">
+              <h4>West India</h4>
+              <ul>
+                <li><a href="#">Pune</a></li>
+                <li><a href="#">Mumbai</a></li>
+              </ul>
+            </div>
+            <div class="accordion-section">
+              <h4>Honeymoon</h4>
+              <ul>
+                <li><a href="#">Goa</a></li>
+                <li><a href="#">Andaman</a></li>
+                <li><a href="#">Kerala</a></li>
+                <li><a href="#">Shimla</a></li>
+                <li><a href="#">Manali</a></li>
+                <li><a href="#">Munnar</a></li>
+                <li><a href="#">Ooty</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="mega-column">
+            <div class="accordion-section">
+              <h4>South India</h4>
+              <ul>
+                <li><a href="#">Tamil Nadu</a></li>
+                <li><a href="#">Kerala</a></li>
+                <li><a href="#">Bangalore</a></li>
+              </ul>
+            </div>
+            <div class="accordion-section">
+              <h4>Spiritual</h4>
+              <ul>
+                <li><a href="#">Ayodhya</a></li>
+                <li><a href="#">Tirupati</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li><a href="#portfolio" class="nav-link"><i class="fas fa-pen-nib"></i> Portfolio</a></li>
+      <li><a href="#contact" class="nav-link"><i class="fas fa-envelope"></i> Contact</a></li>
+      <li><a href="tel:+916382619604" class="btn"><i class="fas fa-phone"></i>&nbsp;+91&nbsp;63826&nbsp;19604</a></li>
+    </ul>
+  </nav>
+
+  <!-----------------------------------------------------------------------------
+  -----------------------------Booking Modal Section-----------------------------
+  ------------------------------------------------------------------------------>
+  <!-- <div id="enquiryModal" class="modal">
+    <div class="modal-content">
+      <span id="closeEnquiryModal" class="close">&times;</span>
+      <h3>Book Your Dream Tour</h3>
+      <p>Fill in the details below to get started!</p>
+      <form id="enquiryForm">
+        <label for="name">Name:</label>
+        <input type="text" id="name" required />
+        <label for="email">Email:</label>
+        <input type="email" id="email" required />
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" required />
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div> -->
+  <div id="bookingModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h3 id="placeName">Package Details</h3>
+      <p><strong>Duration:</strong> <span id="durationText">3 Days / 2 Nights</span></p>
+      <p><strong>Price:</strong> <span id="priceText">₹9,999</span></p>
+      <button id="bookNowBtn">Book on WhatsApp</button>
+    </div>
+  </div>
+
+  
+
+
+  <!-----------------------------------------------------------------------------
+  -----------------------------Overlay Welcome Text------------------------------
+  ------------------------------------------------------------------------------>
+  <div class="content">
+    <h1>Welcome <br><span>to</span><br><span class="tws">Travel With Strangers</span></h1>
+    <p>Explore the shore like never before🌊</p>
+  </div>
+
+  <!-- Background video -->
+  <video class="video-background" autoplay muted loop>
+    <source src="nature.mp4" type="video/mp4" />
+    Your browser does not support HTML5 video.
+  </video>
+
+
+  <!-----------------------------------------------------------------------------
+  ---------------------------TOP DESTINATIONS SECTION----------------------------
+  ------------------------------------------------------------------------------>
+  <section class="destinations" id="destinations">
+    <h2><span>TOP DESTINATIONS</span></h2>
+
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+
+        <!-- Slide 1 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="maldives.avif" alt="Maldives" />
+          <div class="slide-content">
+            <h3>Maldives</h3>
+            <p>Crystal clear waters, white sand beaches.</p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="paris.jpg" alt="Paris" />
+          <div class="slide-content">
+            <h3>Paris</h3>
+            <p>City of love and timeless romance.</p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="bali.jpg" alt="Bali" />
+          <div class="slide-content">
+            <h3>Bali</h3>
+            <p>Temples, forests, and cultural harmony.</p>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="tokyo.jpg" alt="Tokyo" />
+          <div class="slide-content">
+            <h3>Tokyo</h3>
+            <p>Futuristic skyline meets ancient temples.</p>
+          </div>
+        </div>
+
+        <!-- Slide 5 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="newyork.jpg" alt="New York" />
+          <div class="slide-content">
+            <h3>New York</h3>
+            <p>The city that never sleeps, alive with energy.</p>
+          </div>
+        </div>
+
+        <!-- Slide 6 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="rome.jpg" alt="Rome" />
+          <div class="slide-content">
+            <h3>Rome</h3>
+            <p>Step into history with every cobblestone.</p>
+          </div>
+        </div>
+
+        <!-- Slide 7 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="munnar.jpg" alt="Santorini" />
+          <div class="slide-content">
+            <h3>Santorini</h3>
+            <p>Whitewashed beauty overlooking the blue Aegean.</p>
+          </div>
+        </div>
+
+        <!-- Slide 8 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="dubai.jpg" alt="Dubai" />
+          <div class="slide-content">
+            <h3>Dubai</h3>
+            <p>A blend of desert luxury and sky-high wonders.</p>
+          </div>
+        </div>
+
+        <!-- Slide 9 -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="capetown.jpg" alt="Cape Town" />
+          <div class="slide-content">
+            <h3>Cape Town</h3>
+            <p>Mountains, beaches, and rich South African culture.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-----------------------------------------------------------------------------
+  ---------------------------TOP TOUR PACKAGES BY ADN----------------------------
+  ------------------------------------------------------------------------------>
+  <section class="packages" id="packages">
+    <h2>OUR TOUR PACKAGES</h2>
+    <div class="package-grid">
+      <div class="package-card" onclick="toggleIndiaTours()">
+        <img src="india.jpg" alt="India Tours">
+        <div class="package-info">
+          <h3>India Tours</h3>
+          <p>Explore 10 must-visit places across India</p>
+          <span class="price">From ₹4999</span>
+        </div>
+      </div>
+    </div>
+    <div class="place-card" id="india-tour-places">
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="tajmahal.jpeg" alt="Taj Mahal, Agra" />
+        <h4>Taj Mahal, Agra</h4>
+        <p>A symbol of eternal love.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 2 Days/1 night</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="jaipur.jpg" alt="Jaipur, Rajasthan" />
+        <h4>Jaipur, Rajasthan</h4>
+        <p>The pink city with royal palaces.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="goa.jpg" alt="Goa Beaches" />
+        <h4>Goa Beaches</h4>
+        <p>Sun, sand and sea paradise.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="ladakh.jpg" alt="Ladakh, Himalayas" />
+        <h4>Ladakh, Himalayas</h4>
+        <p>Mountains, monasteries and magic.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="kerala.jpeg" alt="Backwaters of Kerala" />
+        <h4>Backwaters of Kerala</h4>
+        <p>Serene houseboat journeys.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="darj.jpg" alt="Darjeeling" />
+        <h4>Darjeeling</h4>
+        <p>Tea gardens and Himalayan views.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="kolkata.jpg" alt="Kolkata" />
+        <h4>Kolkata</h4>
+        <p>Cultural capital of India.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="rishi.jpg" alt="Rishikesh" />
+        <h4>Rishikesh</h4>
+        <p>Yoga capital and Ganga ghats.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="khaj.jpg" alt="Khajuraho Temples" />
+        <h4>Khajuraho Temples</h4>
+        <p>Intricate carvings and history.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+      <div class="place-item" onclick="openEnquiryForm()">
+        <img src="hampi.jpg" alt="Hampi, Karnataka" />
+        <h4>Hampi, Karnataka</h4>
+        <p>Ancient ruins of Vijayanagar Empire.</p>
+        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
+        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
+        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+      </div>
+    </div>
+
+    
+
+    
+  </section>
+
+  <!-----------------------------------------------------------------------------
+  ------------------------------Portfolio Section--------------------------------
+  ------------------------------------------------------------------------------>
+  <section id="portfolio" class="portfolio-section">
+    <h2 class="portfolio-title">Travel Moments </h2>
+
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="culture">Culture</button>
+      <button class="filter-btn" data-filter="adventure">Adventure</button>
+    </div>
+
+    <div class="portfolio-gallery">
+      <div class="portfolio-item nature">
+        <img src="lad.jpg" alt="Ladakh Adventure">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <div class="comments">"Absolutely breathtaking experience!"</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item culture">
+        <img src="jai.webp" alt="Jaipur Royalty">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐</div>
+          <div class="comments">"Loved the rich heritage and architecture!"</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item nature">
+        <img src="ker.avif" alt="Kerala Houseboat">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <div class="comments">"A peaceful and magical journey."</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item adventure">
+        <img src="ris.webp" alt="Rishikesh Rafting">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐</div>
+          <div class="comments">"Thrilling and full of adventure!"</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item culture">
+        <img src="kha.jpg" alt="Khajuraho Temples">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <div class="comments">"The art and history are mind-blowing."</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item adventure">
+        <img src="sunset.jpg" alt="Goa Beaches">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐</div>
+          <div class="comments">"Perfect sunsets and vibes!"</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item culture">
+        <img src="munn.jpg" alt="Munnar">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <div class="comments">"Nature at its best!"</div>
+        </div>
+      </div>
+
+      <div class="portfolio-item culture">
+        <img src="wond.webp" alt="Wonderla">
+        <div class="review">
+          <div class="stars">⭐⭐⭐⭐</div>
+          <div class="comments">"Non-stop fun and thrilling rides!"</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-----------------------------------------------------------------------------
+  -------------------------------Feedback Section--------------------------------
+  ------------------------------------------------------------------------------>
+  <section id="feedback" class="feedback">
+    <h2>We Value Your Feedback!</h2>
+    <p>Please answer a few questions and share your thoughts with us.</p>
+
+    <form class="feedback-form">
+      <!-- Question 1 -->
+      <div class="form-group">
+        <label for="question1">1. How was your experience with our service?</label>
+        <textarea id="question1" name="question1" placeholder="Write your feedback here..." rows="4"
+          required></textarea>
+      </div>
+
+      <!-- Question 2 -->
+      <div class="form-group">
+        <label for="question2">2. What can we improve?</label>
+        <textarea id="question2" name="question2" placeholder="Your suggestions..." rows="4" required></textarea>
+      </div>
+
+      <!-- Question 3 -->
+      <div class="form-group">
+        <label for="question3">3. Would you recommend us to others?</label>
+        <textarea id="question3" name="question3" placeholder="Why or why not?" rows="4" required></textarea>
+      </div>
+
+      <!-- Feedback Textarea -->
+      <div class="form-group">
+        <label for="feedback">Additional Comments:</label>
+        <textarea id="feedback" name="feedback" placeholder="Any additional comments or suggestions?"
+          rows="4"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="submit-btn">Submit Feedback</button>
+    </form>
+  </section>
+
+
+
+  <!-----------------------------------------------------------------------------
+  -----------------------------Contact Form Section------------------------------
+  ------------------------------------------------------------------------------>
+  <section class="contact-section" id="contact-form">
+
+    <div class="contact-info">
+      <p><i class="fas fa-phone-alt"></i> +91 98765 43210</p>
+      <p><i class="fas fa-envelope"></i> info@travelwithstrangers.com</p>
+      <p><i class="fas fa-map-marker-alt"></i> Chennai, India</p>
+    </div>
+
+    <div class="social-icons">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <div class="faq">
+      <h3>Frequently Asked Questions</h3>
+      <p><strong>Q:</strong> Can I cancel a booking?</p>
+      <p><strong>A:</strong> Yes, up to 24 hours before the trip.</p>
+      <p><strong>Q:</strong> Do you offer group discounts?</p>
+      <p><strong>A:</strong> Absolutely! Contact us for group rates.</p>
+    </div>
+
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.252293808935!2d80.2314284!3d13.0738309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265f3b5d2edb7%3A0x6bb2b64e1e214f5b!2sChennai%2C%20Tamil%20Nadu%2C%20India!5e0!3m2!1sen!2sin!4v1612431044560!5m2!1sen!2sin"></iframe>
+
+  </section>
+
+  <!-----------------------------------------------------------------------------
+  -----------------------------Enquiry Form Section------------------------------
+  ------------------------------------------------------------------------------>
+  <div id="enquiryModal" class="enquiry-modal-backdrop">
+  <div class="enquiry-container" id="enquiry-container" data-aos="zoom-in">
+    <button class="enquiry-close" onclick="closeEnquiryForm()">×</button>
+    <h2>Book Your Dream Tour</h2>
+    <form id="enquiry-form">
+      <div class="form-group1">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required />
+      </div>
+
+      <div class="form-group1">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+
+      <div class="form-group1">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" required />
+      </div>
+
+      <div class="form-group1">
+        <label for="destination">Select Destination</label>
+        <select id="destination" required>
+          <option value="">-- Choose Destination --</option>
+          <option value="Maldives">Maldives</option>
+          <option value="Bali">Bali</option>
+          <option value="Paris">Paris</option>
+          <option value="Swiss Alps">Swiss Alps</option>
+          <option value="Kerala">Kerala</option>
+        </select>
+      </div>
+
+      <div class="form-group1">
+        <label for="date">Preferred Travel Date</label>
+        <input type="date" id="date" required />
+      </div>
+
+      <div class="form-group1">
+        <label for="message">Special Requests</label>
+        <textarea id="message" rows="4" placeholder="Anything specific you want?"></textarea>
+      </div>
+
+      <button class="submit">Submit Enquiry</button>
+    </form>
+  </div>
+</div>
+
+
+
+  <!-----------------------------------------------------------------------------
+  ---------------------------WhatsApp Floating Button----------------------------
+  ------------------------------------------------------------------------------>
+  <a href="https://wa.me/918098594364" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+
+  <!-----------------------------------------------------------------------------
+  --------------------------------View Count Box---------------------------------
+  ------------------------------------------------------------------------------>
+  <!-- View Count Box -->
+  <div class="view-box" onclick="toggleViewCount()" id="box">🎁 Open</div>
+  <!-- Hidden Popup -->
+  <div class="view-count-popup" id="popup">
+    👁️ Views: <span id="viewCount">0</span>
+  </div>
+
+
+  <!-----------------------------------------------------------------------------
+  -------------------------------Script Imports--------------------------------
+  ------------------------------------------------------------------------------>
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- GSAP Script CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <!-- Confetti Script CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+
+</body>
+
+</html>

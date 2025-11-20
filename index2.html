@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Bar Animation</title>
+    <!-- FontAwesome for Search Icon -->
+    <link href="https://use.fontawesome.com/releases/v5.6.1/css/all.css" rel="stylesheet">
+    <!-- Google Fonts (Lato) -->
+    <link href="https://fonts.googleapis.com/css2?family=Lato&display=swap" rel="stylesheet">
+    <style>
+        /* Body and general layout */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #b2e0df;
+            font-family: 'Lato', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+        }
+
+        /* Search container styling */
+        .search-container {
+            position: relative;
+            background: #fff;
+            height: 40px;
+            border-radius: 30px;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            transition: 0.8s;
+            box-shadow: 4px 4px 6px rgba(255, 255, 255, 0.3),
+                        -4px -4px 6px rgba(116, 125, 136, 0.2),
+                        inset -4px -4px 6px rgba(255, 255, 255, 0.2),
+                        inset 4px 4px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Before pseudo-element for the underline animation */
+        .search-container::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: #5cbdbb;
+            transition: width 0.4s ease;
+        }
+
+        /* Input field inside search container */
+        .search-input {
+            background: transparent;
+            border: none;
+            outline: none;
+            width: 0;
+            font-size: 16px;
+            font-weight: 500;
+            padding: 0;
+            transition: 0.8s;
+        }
+
+        /* Search button */
+        .search-btn i {
+            color: #5cbdbb;
+            font-size: 20px;
+        }
+
+        /* Expand search input on hover */
+        .search-container:hover > .search-input {
+            width: 200px;
+            padding: 10px;
+        }
+
+        /* Expand underline when hovering over the search container */
+        .search-container:hover::before {
+            width: 100%;
+        }
+
+        /* Search container animation on hover */
+        @keyframes hoverShake {
+            0% { transform: skew(0deg, 0deg); }
+            25% { transform: skew(5deg, 5deg); }
+            75% { transform: skew(-5deg, -5deg); }
+            100% { transform: skew(0deg, 0deg); }
+        }
+
+        .search-container:hover {
+            animation: hoverShake 0.15s linear 3;
+        }
+
+        /* Responsive design for smaller screens */
+        @media (max-width: 600px) {
+            .search-container {
+                width: 90%;
+            }
+
+            .search-container .search-input {
+                width: 0;
+            }
+
+            .search-container:hover > .search-input {
+                width: 160px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="search-container">
+        <input type="text" name="search" placeholder="Search..." class="search-input">
+        <a href="#" class="search-btn">
+            <i class="fas fa-search"></i>      
+        </a>
+    </div>
+
+</body>
+</html>
