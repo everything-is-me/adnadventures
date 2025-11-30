@@ -318,13 +318,6 @@ Additional Comments:%0A${additional}`;
   window.open(whatsappURL, "_blank");
 });
 
-
-
-
-
-
-
-
 // Close modals when clicking outside of them
 document.addEventListener("click", function (event) {
   const navLinks = document.getElementById("nav-links");
