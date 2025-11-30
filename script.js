@@ -265,27 +265,27 @@ const packageDetails = {
 };
 
 // Add click event to all <li><a> inside mega menu
-document.querySelectorAll('.mega-menu li a').forEach(link => {
-  link.addEventListener('click', (e) => {
-    console.log(link.textContent.trim());
-    e.preventDefault();
-    const place = link.textContent.trim();
-    const details = packageDetails[place] || { duration: 'Coming Soon', price: 'TBA' };
+// document.querySelectorAll('.mega-menu li a').forEach(link => {
+//   link.addEventListener('click', (e) => {
+//     console.log(link.textContent.trim());
+//     e.preventDefault();
+//     const place = link.textContent.trim();
+//     const details = packageDetails[place] || { duration: 'Coming Soon', price: 'TBA' };
 
-    // Fill modal content
-    placeNameEl.textContent = place;
-    durationText.textContent = details.duration;
-    priceText.textContent = details.price;
+//     // Fill modal content
+//     placeNameEl.textContent = place;
+//     durationText.textContent = details.duration;
+//     priceText.textContent = details.price;
 
-    // WhatsApp Booking
-    const phone = '918098594364'; // Replace with your number
-    const message = `Hello! I am interested in the *${place}* package.\nDuration: ${details.duration}\nPrice: ${details.price}`;
-    bookNowBtn.onclick = () => window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
+//     // WhatsApp Booking
+//     const phone = '918098594364'; // Replace with your number
+//     const message = `Hello! I am interested in the *${place}* package.\nDuration: ${details.duration}\nPrice: ${details.price}`;
+//     bookNowBtn.onclick = () => window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank');
 
-    // Show modal
-    modal.style.display = 'flex';
-  });
-});
+//     // Show modal
+//     modal.style.display = 'flex';
+//   });
+// });
 
 // Close modal
 closeModal.onclick = () => modal.style.display = 'none';

@@ -27,7 +27,7 @@
   ------------------------------------NavBar-------------------------------------
   ------------------------------------------------------------------------------>
   <nav>
-    <div class="logo"><i class="fas fa-plane-departure"></i> Travel With Strangers</div>
+    <div class="logo"><img src="logo.webp" alt="" style="height: 7%; width: 7%;"> ADN Adventures</div>
     <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
     <ul class="nav-links" id="nav-links">
       <li><a href="#home" class="nav-link"><i class="fas fa-home"></i> Home</a></li>
@@ -40,7 +40,7 @@
             <div class="accordion-section">
               <h4>North India</h4>
               <ul>
-                <li><a href="#">Delhi</a></li>
+                <li><a href="#" onclick="openEnquiryForm()">Delhi</a></li>
                 <li><a href="#">Agra</a></li>
                 <li><a href="#">Manali</a></li>
                 <li><a href="#">Shimla</a></li>
@@ -152,15 +152,15 @@
     </div>
   </div>
 
-  
+
 
 
   <!-----------------------------------------------------------------------------
   -----------------------------Overlay Welcome Text------------------------------
   ------------------------------------------------------------------------------>
   <div class="content">
-    <h1>Welcome <br><span>to</span><br><span class="tws">Travel With Strangers</span></h1>
-    <p>Explore the shore like never before🌊</p>
+    <h1>Welcome <br><span>to</span><br><span class="tws">ADN Adventures</span></h1>
+    <p>Explore the shore like never before</p>
   </div>
 
   <!-- Background video -->
@@ -176,94 +176,104 @@
   <section class="destinations" id="destinations">
     <h2><span>TOP DESTINATIONS</span></h2>
 
-    <!-- Swiper -->
     <div class="swiper mySwiper">
       <div class="swiper-wrapper">
 
-        <!-- Slide 1 -->
+        <!-- North 1 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="maldives.avif" alt="Maldives" />
+          <img src="image/ladakh.jpg" alt="Ladakh" />
           <div class="slide-content">
-            <h3>Maldives</h3>
-            <p>Crystal clear waters, white sand beaches.</p>
+            <h3>Ladakh</h3>
+            <p>Pangong Lake, Nubra Valley, Khardung La.</p>
           </div>
         </div>
 
-        <!-- Slide 2 -->
+        <!-- North 2 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="paris.jpg" alt="Paris" />
+          <img src="image/kashmir.jpeg" alt="Kashmir" />
           <div class="slide-content">
-            <h3>Paris</h3>
-            <p>City of love and timeless romance.</p>
+            <h3>Kashmir</h3>
+            <p>Gulmarg, Pahalgam, Sonmarg, Dal Lake.</p>
           </div>
         </div>
 
-        <!-- Slide 3 -->
+        <!-- North 3 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="bali.jpg" alt="Bali" />
+          <img src="image/manali.jpg" alt="Manali" />
           <div class="slide-content">
-            <h3>Bali</h3>
-            <p>Temples, forests, and cultural harmony.</p>
+            <h3>Manali</h3>
+            <p>Solang Valley, Atal Tunnel, mountain charm.</p>
           </div>
         </div>
 
-        <!-- Slide 4 -->
+        <!-- South 1 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="tokyo.jpg" alt="Tokyo" />
+          <img src="image/munnar.jpeg" alt="Munnar" />
           <div class="slide-content">
-            <h3>Tokyo</h3>
-            <p>Futuristic skyline meets ancient temples.</p>
+            <h3>Munnar</h3>
+            <p>Misty tea gardens and cool hill climate.</p>
           </div>
         </div>
 
-        <!-- Slide 5 -->
+        <!-- South 2 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="newyork.jpg" alt="New York" />
+          <img src="image/ooty.jpeg" alt="Ooty" />
           <div class="slide-content">
-            <h3>New York</h3>
-            <p>The city that never sleeps, alive with energy.</p>
+            <h3>Ooty</h3>
+            <p>Nilgiri hills, lakes, and scenic beauty.</p>
           </div>
         </div>
 
-        <!-- Slide 6 -->
+        <!-- South 3 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="rome.jpg" alt="Rome" />
+          <img src="image/coorg.jpeg" alt="Coorg" />
           <div class="slide-content">
-            <h3>Rome</h3>
-            <p>Step into history with every cobblestone.</p>
+            <h3>Coorg</h3>
+            <p>Coffee estates, forests, waterfalls.</p>
           </div>
         </div>
 
-        <!-- Slide 7 -->
+        <!-- West 1 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="munnar.jpg" alt="Santorini" />
+          <img src="goa.jpg" alt="Goa" />
           <div class="slide-content">
-            <h3>Santorini</h3>
-            <p>Whitewashed beauty overlooking the blue Aegean.</p>
+            <h3>Goa</h3>
+            <p>Beaches, nightlife, and water sports.</p>
           </div>
         </div>
 
-        <!-- Slide 8 -->
+        <!-- West 2 -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="dubai.jpg" alt="Dubai" />
+          <img src="image/udaipur.jpeg" alt="Udaipur" />
           <div class="slide-content">
-            <h3>Dubai</h3>
-            <p>A blend of desert luxury and sky-high wonders.</p>
+            <h3>Udaipur</h3>
+            <p>Lakes, palaces, and royal culture.</p>
           </div>
         </div>
 
-        <!-- Slide 9 -->
+        <!-- East -->
         <div class="swiper-slide" onclick="openEnquiryForm()">
-          <img src="capetown.jpg" alt="Cape Town" />
+          <img src="image/meghalaya.jpeg" alt="Meghalaya" />
           <div class="slide-content">
-            <h3>Cape Town</h3>
-            <p>Mountains, beaches, and rich South African culture.</p>
+            <h3>Meghalaya</h3>
+            <p>Root bridges, waterfalls, Dawki river.</p>
+          </div>
+        </div>
+
+        <!-- Central -->
+        <div class="swiper-slide" onclick="openEnquiryForm()">
+          <img src="image/khajuraho.jpeg" alt="Khajuraho" />
+          <div class="slide-content">
+            <h3>Khajuraho</h3>
+            <p>UNESCO temples and cultural heritage.</p>
           </div>
         </div>
 
       </div>
     </div>
   </section>
+
+
 
   <!-----------------------------------------------------------------------------
   ---------------------------TOP TOUR PACKAGES BY ADN----------------------------
@@ -285,87 +295,58 @@
         <img src="tajmahal.jpeg" alt="Taj Mahal, Agra" />
         <h4>Taj Mahal, Agra</h4>
         <p>A symbol of eternal love.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 2 Days/1 night</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="jaipur.jpg" alt="Jaipur, Rajasthan" />
         <h4>Jaipur, Rajasthan</h4>
         <p>The pink city with royal palaces.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="goa.jpg" alt="Goa Beaches" />
         <h4>Goa Beaches</h4>
         <p>Sun, sand and sea paradise.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="ladakh.jpg" alt="Ladakh, Himalayas" />
         <h4>Ladakh, Himalayas</h4>
         <p>Mountains, monasteries and magic.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="kerala.jpeg" alt="Backwaters of Kerala" />
         <h4>Backwaters of Kerala</h4>
         <p>Serene houseboat journeys.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="darj.jpg" alt="Darjeeling" />
         <h4>Darjeeling</h4>
         <p>Tea gardens and Himalayan views.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="kolkata.jpg" alt="Kolkata" />
         <h4>Kolkata</h4>
         <p>Cultural capital of India.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="rishi.jpg" alt="Rishikesh" />
         <h4>Rishikesh</h4>
         <p>Yoga capital and Ganga ghats.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="khaj.jpg" alt="Khajuraho Temples" />
         <h4>Khajuraho Temples</h4>
         <p>Intricate carvings and history.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
       </div>
       <div class="place-item" onclick="openEnquiryForm()">
         <img src="hampi.jpg" alt="Hampi, Karnataka" />
         <h4>Hampi, Karnataka</h4>
         <p>Ancient ruins of Vijayanagar Empire.</p>
-        <p><i class="fas fa-wallet"></i> Budget: ₹15,000</p>
-        <p><i class="fas fa-clock"></i> Duration: 5 Days</p>
-        <p><i class="fas fa-sun"></i> Best Time to Visit: October - March</p>
+
       </div>
     </div>
 
-    
 
-    
+
+
   </section>
 
   <!-----------------------------------------------------------------------------
@@ -523,51 +504,51 @@
   -----------------------------Enquiry Form Section------------------------------
   ------------------------------------------------------------------------------>
   <div id="enquiryModal" class="enquiry-modal-backdrop">
-  <div class="enquiry-container" id="enquiry-container" data-aos="zoom-in">
-    <button class="enquiry-close" onclick="closeEnquiryForm()">×</button>
-    <h2>Book Your Dream Tour</h2>
-    <form id="enquiry-form">
-      <div class="form-group1">
-        <label for="name">Full Name</label>
-        <input type="text" id="name" placeholder="Enter your full name" required />
-      </div>
+    <div class="enquiry-container" id="enquiry-container" data-aos="zoom-in">
+      <button class="enquiry-close" onclick="closeEnquiryForm()">×</button>
+      <h2>Book Your Dream Tour</h2>
+      <form id="enquiry-form">
+        <div class="form-group1">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your full name" required />
+        </div>
 
-      <div class="form-group1">
-        <label for="email">Email Address</label>
-        <input type="email" id="email" placeholder="Enter your email" required />
-      </div>
+        <div class="form-group1">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+        </div>
 
-      <div class="form-group1">
-        <label for="phone">Phone Number</label>
-        <input type="tel" id="phone" placeholder="Enter your phone number" required />
-      </div>
+        <div class="form-group1">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number" required />
+        </div>
 
-      <div class="form-group1">
-        <label for="destination">Select Destination</label>
-        <select id="destination" required>
-          <option value="">-- Choose Destination --</option>
-          <option value="Maldives">Maldives</option>
-          <option value="Bali">Bali</option>
-          <option value="Paris">Paris</option>
-          <option value="Swiss Alps">Swiss Alps</option>
-          <option value="Kerala">Kerala</option>
-        </select>
-      </div>
+        <div class="form-group1">
+          <label for="destination">Select Destination</label>
+          <select id="destination" required>
+            <option value="">-- Choose Destination --</option>
+            <option value="Maldives">Maldives</option>
+            <option value="Bali">Bali</option>
+            <option value="Paris">Paris</option>
+            <option value="Swiss Alps">Swiss Alps</option>
+            <option value="Kerala">Kerala</option>
+          </select>
+        </div>
 
-      <div class="form-group1">
-        <label for="date">Preferred Travel Date</label>
-        <input type="date" id="date" required />
-      </div>
+        <div class="form-group1">
+          <label for="date">Preferred Travel Date</label>
+          <input type="date" id="date" required />
+        </div>
 
-      <div class="form-group1">
-        <label for="message">Special Requests</label>
-        <textarea id="message" rows="4" placeholder="Anything specific you want?"></textarea>
-      </div>
+        <div class="form-group1">
+          <label for="message">Special Requests</label>
+          <textarea id="message" rows="4" placeholder="Anything specific you want?"></textarea>
+        </div>
 
-      <button class="submit">Submit Enquiry</button>
-    </form>
+        <button class="submit">Submit Enquiry</button>
+      </form>
+    </div>
   </div>
-</div>
 
 
 

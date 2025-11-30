@@ -29,7 +29,7 @@ html {
 *************************NAVBAR***************************
 **********************************************************/
 nav {
-  background: #ffe3cb;
+  background: #111111;
   padding: 1rem 2rem;
   display: flex;
   justify-content: space-between;
@@ -41,12 +41,15 @@ nav {
 }
 
 .logo {
-  color: #e9656f;
+  color: #e97c22d2;
   font-size: 1.8rem;
-  font-family: "Times New Roman", Times, serif;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
   font-weight: bold;
   text-shadow: 2px 2px 8px rgba(255, 255, 255, 0.3);
+  display: flex;
   transition: transform 0.4s ease;
+  align-items: center;
+  gap: 10px;
 }
 
 .logo i {
@@ -66,7 +69,7 @@ nav {
 }
 
 .nav-links a {
-  color: #e9656f;
+  color: #e97c22d2;
   text-decoration: none;
   font-size: 1rem;
   transition: transform 0.4s ease, color 0.3s;
@@ -100,7 +103,7 @@ nav {
   position: absolute;
   top: 100%;
   left: -400px;
-  background: #fff5ec;
+  background: #f0944a;
   display: none;
   padding: 1rem;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
@@ -143,9 +146,10 @@ nav {
 
 .mega-column ul li a {
   text-decoration: none;
-  color: #e9656f;
+  color:#130a03 ;
   font-size: 0.95rem;
   transition: color 0.3s;
+  
 }
 
 .mega-column ul li a:hover {
@@ -328,6 +332,7 @@ nav {
     font-size: 1rem;
     padding: 0.5rem 0;
     position: relative;
+    font-weight: bold;
   }
 
   .accordion-section h4::after {
@@ -434,8 +439,8 @@ section.destinations h2 {
   font-size: 2.5rem;
   margin-bottom: 3rem;
   font-family: Georgia, "Times New Roman", Times, serif;
-  color: #e9656f;
-  background: #ffe3cb;
+  color: #e97c22e7;
+  background: #1a1919d0;
   backdrop-filter: blur(30px);
   display: inline-block;
   border-radius: 10px;
@@ -447,7 +452,7 @@ section.destinations h2 {
 }
 
 .swiper-slide {
-  background: #ffe3cb;
+  background: #e97c22;
   border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
@@ -472,7 +477,7 @@ section.destinations h2 {
 
 .slide-content h3 {
   margin: 0.5rem 0;
-  color: #e9656f;
+  color: #0a0a0ae7;
   font-size: 1.5rem;
   text-align: center;
   font-family: "Times New Roman", Times, serif;
@@ -517,10 +522,10 @@ section.packages {
 
 section.packages h2 {
   font-size: 2.5rem;
-  color: #e9656f;
+  color: #e97c22e7;
   margin-bottom: 2rem;
   font-family: Georgia, "Times New Roman", Times, serif;
-  background: #ffe3cb;
+  background: #080808ec;
   backdrop-filter: blur(30px);
   display: inline-block;
   border-radius: 10px;
@@ -567,7 +572,7 @@ section.packages h2 {
   margin: 0.5rem 0;
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
   font-size: 3rem;
-  color: #e9656f;
+  color: #e97c22e7;
 }
 
 .package-info p {
@@ -579,8 +584,8 @@ section.packages h2 {
 .package-info .price {
   display: inline-block;
   margin-top: 0.5rem;
-  background: #ffe3cb;
-  color: #e9656f;
+  background: #050505d2;
+  color: #e97c22e7;
   font-weight: bold;
   padding: 1rem 1.2rem;
   border-radius: 15px;
@@ -589,7 +594,7 @@ section.packages h2 {
 
 .place-item {
   height: 100%;
-  background: #ffe3cb;
+  background: #f79b50;
   padding: 1rem;
   border-radius: 20px;
   /* flex: 2 2 200px; */
@@ -599,7 +604,7 @@ section.packages h2 {
 }
 
 .place-item h4 {
-  color: #e9656f;
+  color: #070707;
   font-size: 2rem;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
 }
@@ -726,7 +731,7 @@ section.packages h2 {
 **********************************************************/
 .portfolio-section {
   padding: 4rem 2rem;
-  background: #ffe3cb;
+  background: #f8af6ef8;
   color: white;
   text-align: center;
 }
@@ -734,7 +739,7 @@ section.packages h2 {
 .portfolio-title {
   font-size: 2.5rem;
   margin-bottom: 2rem;
-  color: #e9656f;
+  color: #0e0d0d;
   font-family: "Times New Roman", Times, serif;
 }
 
@@ -759,7 +764,7 @@ section.packages h2 {
 
 .filter-btn:hover,
 .filter-btn.active {
-  background: #e9656f;
+  background: #e97c22e7;
 }
 
 .portfolio-gallery {
@@ -839,7 +844,7 @@ section.packages h2 {
 **********************************************************/
 /* Feedback Section Styling */
 .feedback {
-  background-color: #ffe3cb5e;
+  background-color: #f3a15e5d;
   padding: 40px;
   margin: 50px 0;
   text-align: center;
@@ -850,7 +855,7 @@ section.packages h2 {
   font-family: "MyTravelFont", sans-serif;
   font-size: 2.5rem;
   margin-bottom: 20px;
-  color: #e9656f;
+  color: #080808f5;
 }
 
 .feedback p {
@@ -909,7 +914,7 @@ section.packages h2 {
 }
 
 .submit-btn:hover {
-  background-color: #e9656f;
+  background-color: #e97c22e7;
 }
 
 @media (max-width: 768px) {
@@ -1053,7 +1058,7 @@ iframe {
 /* Enquiry Form Container */
 .enquiry-container {
   position: relative;
-  background: #fff;
+  background: #f0944ae7;
   padding: 2rem;
   border-radius: 1rem;
   max-width: 500px;
@@ -1071,7 +1076,7 @@ iframe {
 .enquiry-container h2 {
   font-size: 2rem;
   font-family: "MyTravelFont", sans-serif;
-  color: #e9656f;
+  color: #050505;
   text-align: center;
   margin-bottom: 1rem;
 }
@@ -1129,7 +1134,7 @@ iframe {
 }
 
 .submit:hover {
-  background-color: #e9656f;
+  background-color: #080808;
   color: white;
 }
 
@@ -1199,14 +1204,14 @@ iframe {
   right: 20px;
   width: 120px;
   height: 50px;
-  background: #ffe3cb;
+  background: #f5a967ec;
   border-radius: 10px;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: bold;
-  color: #e9656f;
+  color: #0e0d0d;
   font-family: sans-serif;
   cursor: pointer;
   z-index: 9999;
